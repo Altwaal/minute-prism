@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minute Prism — Science &amp; What-If Shorts</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131b33;
+      --border: #243055;
+      --text: #eef2ff;
+      --muted: #9fb0d8;
+      --accent: #facc15;
+      --accent-2: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #182347 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      width: min(860px, 92vw);
+      margin: 4rem auto;
+      flex: 1;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      margin: 1rem 0 0.75rem;
+      line-height: 1.15;
+    }
+    .lead {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 68ch;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-top: 1.75rem;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: var(--accent-2);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.5rem;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 0.7rem 1.25rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      background: var(--accent);
+      color: #0b1020;
+    }
+    a.btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    a { color: var(--accent-2); }
+    footer {
+      width: min(860px, 92vw);
+      margin: 0 auto 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer nav { display: flex; gap: 1.25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Minute Prism</span>
+    <h1>Curious Science &amp; What-If Shorts in 60 Seconds</h1>
+    <p class="lead">
+      <strong>Minute Prism</strong> creates original animated science, space, physics, and human-body
+      short-form explainer videos published on YouTube at
+      <a href="https://www.youtube.com/@MinutePrism" target="_blank" rel="noopener noreferrer">@MinutePrism</a>.
+    </p>
+    <div class="actions">
+      <a class="btn" href="https://www.youtube.com/@MinutePrism" target="_blank" rel="noopener noreferrer">Visit @MinutePrism on YouTube</a>
+      <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+      <a class="btn secondary" href="terms.html">Terms of Service</a>
+    </div>
+
+    <section class="card">
+      <h2>About Minute Prism Uploader</h2>
+      <p>
+        <strong>Minute Prism Uploader</strong> is a personal, locally operated publishing utility used
+        solely by the owner of the <strong>Minute Prism</strong> YouTube channel to upload and schedule
+        original video content (titles, descriptions, captions, and thumbnails) through the official
+        YouTube Data API v3.
+      </p>
+      <ul>
+        <li>Used strictly for managing uploads to our own YouTube channel.</li>
+        <li>Does not accept public user accounts, store data on external servers, or sell user information.</li>
+        <li>Requests only the minimum YouTube API scopes needed to upload videos and confirm the connected channel.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>
+        Questions about Minute Prism or Minute Prism Uploader? Email
+        <a href="mailto:justicewithabs2@gmail.com">justicewithabs2@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Minute Prism</span>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </footer>
+</body>
+</html>
